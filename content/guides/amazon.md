@@ -3,6 +3,7 @@ title: Amazon
 image: /images/ascendancies/amazon.png
 class: Huntress
 tier: A
+outdated: true
 sections:
   - title: "Introduction"
     content: |

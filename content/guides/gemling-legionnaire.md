@@ -3,6 +3,7 @@ title: Gemling Legionnaire
 image: /images/ascendancies/gemling-legionnaire.png
 class: Mercenary
 tier: A
+outdated: true
 sections:
   - title: "Introduction"
     content: |

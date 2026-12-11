@@ -3,6 +3,7 @@ title: Spirit Walker
 image: /images/ascendancies/spirit-walker.png
 class: Huntress
 tier: A
+outdated: true
 sections:
   - title: "Introduction"
     content: |

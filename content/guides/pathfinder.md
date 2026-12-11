@@ -3,6 +3,7 @@ title: Pathfinder
 image: /images/ascendancies/pathfinder.png
 class: Ranger
 tier: B
+outdated: true
 sections:
   - title: "Introduction"
     content: |

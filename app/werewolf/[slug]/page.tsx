@@ -51,6 +51,14 @@ export default async function WerewolfGuidePage({
           </span>
         </p>
       </header>
+      {guide.outdated && (
+        <aside className={styles.patchNotice} role="note">
+          <strong>Not tested in 1.0 yet.</strong> The 1.0 update changed a lot,
+          but every principle explained in this guide still applies, so you can
+          follow the same logic to adapt the build in the meantime. I will
+          update it as soon as possible.
+        </aside>
+      )}
       {guide.sections.map((section, index) => {
         // A guide can open with a contents list; it sits above the first heading.
         const contents =

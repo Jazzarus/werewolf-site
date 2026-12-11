@@ -3,6 +3,7 @@ title: Stormweaver
 image: /images/ascendancies/stormweaver.png
 class: Sorceress
 tier: B
+outdated: true
 sections:
   - title: "Introduction"
     content: |

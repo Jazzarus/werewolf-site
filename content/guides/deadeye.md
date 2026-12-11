@@ -3,6 +3,7 @@ title: Deadeye
 image: /images/ascendancies/deadeye.png
 class: Ranger
 tier: C
+outdated: true
 sections:
   - title: "Introduction"
     content: |

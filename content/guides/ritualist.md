@@ -3,6 +3,7 @@ title: Ritualist
 image: /images/ascendancies/ritualist.png
 class: Huntress
 tier: S
+outdated: true
 sections:
   - title: "Introduction"
     content: |

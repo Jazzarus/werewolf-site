@@ -3,6 +3,7 @@ title: Tactician
 image: /images/ascendancies/tactician.png
 class: Mercenary
 tier: S
+outdated: true
 sections:
   - title: "Introduction"
     content: |

@@ -3,6 +3,7 @@ title: Shaman
 image: /images/ascendancies/shaman.png
 class: Druid
 tier: S
+outdated: true
 sections:
   - title: "Introduction"
     content: |

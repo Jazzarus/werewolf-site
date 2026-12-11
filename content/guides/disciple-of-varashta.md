@@ -3,6 +3,7 @@ title: Disciple of Varashta
 image: /images/ascendancies/disciple-of-varashta.png
 class: Sorceress
 tier: A
+outdated: true
 sections:
   - title: "Introduction"
     content: |

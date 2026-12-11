@@ -23,6 +23,8 @@ export type Guide = {
   tier: string;
   /** True while every section still holds placeholder copy. */
   isPlaceholder: boolean;
+  /** "outdated: true" in front matter: shows the "not tested in 1.0" notice. */
+  outdated?: boolean;
   sections: GuideSection[];
 };
 
@@ -188,6 +190,7 @@ export async function getGuideBySlug(slug: string): Promise<Guide> {
     class: getRequiredString(data.class, "class", fileName),
     tier: getRequiredString(data.tier, "tier", fileName),
     isPlaceholder: isPlaceholderGuide(sectionData),
+    outdated: data.outdated === true,
     sections,
   };
 }

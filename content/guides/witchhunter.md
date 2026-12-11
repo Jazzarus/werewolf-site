@@ -3,6 +3,7 @@ title: Witchhunter
 image: /images/ascendancies/witchhunter.png
 class: Mercenary
 tier: A
+outdated: true
 sections:
   - title: "Introduction"
     content: |

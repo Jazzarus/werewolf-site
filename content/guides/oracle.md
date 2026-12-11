@@ -3,6 +3,7 @@ title: Oracle
 image: /images/ascendancies/oracle.png
 class: Druid
 tier: S+
+outdated: true
 sections:
   - title: "Introduction"
     content: |

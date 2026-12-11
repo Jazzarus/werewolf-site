@@ -3,6 +3,7 @@ title: Blood Mage
 image: /images/ascendancies/blood-mage.png
 class: Witch
 tier: B
+outdated: true
 sections:
   - title: "Introduction"
     content: |

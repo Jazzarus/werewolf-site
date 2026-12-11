@@ -259,6 +259,26 @@
   to { opacity: 1; translate: 0 0; }
 }
 
+/* Notice under the class and tier for guides not yet updated for the current patch. */
+.patchNotice {
+  max-width: var(--reading-width);
+  margin: 0 auto 1.5rem;
+  padding: 0.75rem 1rem;
+  background: linear-gradient(180deg, rgb(74 19 17 / 40%), rgb(22 22 19 / 70%));
+  border: 1px solid #5a4630;
+  border-left: 3px solid #a8834c;
+  color: #d9ccaa;
+  font-size: 0.95rem;
+  line-height: 1.65;
+  text-wrap: pretty;
+}
+.patchNotice strong {
+  color: var(--color-gold-bright);
+  font-family: var(--font-display);
+  font-weight: 400;
+  letter-spacing: 0.03em;
+}
+
 /* Tier colours: crimson at the top, gold, bronze, then cold steel. */
 .tierBadge {
   --tier-from: #4a4740;

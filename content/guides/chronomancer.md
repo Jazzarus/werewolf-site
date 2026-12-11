@@ -3,6 +3,7 @@ title: Chronomancer
 image: /images/ascendancies/chronomancer.png
 class: Sorceress
 tier: A
+outdated: true
 sections:
   - title: "Introduction"
     content: |
