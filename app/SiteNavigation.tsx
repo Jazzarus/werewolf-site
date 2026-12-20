@@ -11,9 +11,9 @@ const navigationLinks = [
   { href: "/tier-list", label: "Tier List" },
   { href: "/farms", label: "Farms" },
   { href: "/faq", label: "FAQ" },
-  { href: "/research", label: "Research" },
   { href: "/community", label: "Community" },
   { href: "/art", label: "Art" },
+  { href: "/tools", label: "Tools" },
   { href: "/jazzarus", label: "Jazzarus" },
 ] as const;
 

@@ -1,0 +1,246 @@
+.intro {
+  max-width: 43rem;
+  margin: -0.5rem auto clamp(1.5rem, 3cqi, 2.25rem);
+  color: var(--color-muted);
+  text-align: center;
+}
+
+/* Centre each section in a reading column, like the guide pages. */
+.section.section {
+  max-width: var(--reading-width);
+  margin-inline: auto;
+}
+.section code { -webkit-box-decoration-break: clone; box-decoration-break: clone; }
+/* Folder paths sit on their own line so they never split across two boxes. */
+.path.path {
+  display: block;
+  width: fit-content;
+  max-width: 100%;
+  margin: 0.45rem 0;
+  padding: 0.3rem 0.65rem;
+  line-height: 1.5;
+}
+.nowrap { white-space: nowrap; }
+
+.visuallyHidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+/* Download box: the button and size on one line, the four sound buttons below. */
+.downloadPanel {
+  max-width: var(--reading-width);
+  margin: 1.5rem 0 2rem;
+  padding: clamp(1rem, 2.5cqi, 1.4rem);
+  display: grid;
+  gap: 1.1rem;
+  border: 10px solid transparent;
+  border-image: url("/assets/dialog-bg-mirrored.webp") 60 fill / 10px / 0 stretch;
+}
+.downloadRow {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.6rem 1.1rem;
+}
+.downloadRow .downloadMeta {
+  margin: 0;
+  color: var(--color-muted);
+  font-family: var(--font-display);
+  font-size: 0.875rem;
+  letter-spacing: 0.04em;
+}
+.downloadButton {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.55rem;
+  padding: 0.65rem 1.35rem 0.6rem;
+  background: linear-gradient(180deg, #8f2e26, #4a1311);
+  border: 1px solid #a8834c;
+  box-shadow: inset 0 1px 0 rgb(255 255 255 / 10%), 0 3px 10px rgb(0 0 0 / 55%);
+  color: #f8ebc8;
+  font-family: var(--font-display);
+  font-size: 1.0625rem;
+  letter-spacing: 0.05em;
+  text-decoration: none;
+  text-shadow: 0 1px 2px #000;
+  transition: filter 160ms ease, transform 160ms ease;
+}
+.downloadButton svg { width: 1.15rem; height: 1.15rem; }
+.downloadButton:hover, .downloadButton:focus-visible {
+  color: #fff3d6;
+  filter: brightness(1.18);
+  transform: translateY(-1px);
+}
+
+.soundList.soundList {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 0.5rem;
+}
+.soundList.soundList li + li { margin-top: 0; }
+.soundButton.soundButton {
+  width: 100%;
+  min-height: 0;
+  display: flex;
+  align-items: center;
+  gap: 0.45rem;
+  padding: 0.35rem 0.5rem 0.35rem 0.35rem;
+  background: rgb(6 8 10 / 55%);
+  border: 1px solid #4d4532;
+  color: #d9ccaa;
+  font-family: var(--font-display);
+  font-size: 0.85rem;
+  letter-spacing: 0.02em;
+  text-align: left;
+  cursor: pointer;
+  transition: border-color 160ms ease, color 160ms ease, background 160ms ease;
+}
+.soundButton.soundButton:hover, .soundButton.soundButton:focus-visible { border-color: var(--color-gold); color: var(--color-gold-bright); }
+.soundButton.soundButton[data-playing] {
+  border-color: var(--color-gold-bright);
+  background: rgb(101 27 25 / 45%);
+  color: var(--color-gold-bright);
+}
+.soundIcon {
+  flex: none;
+  display: grid;
+  place-items: center;
+  width: 1.65rem;
+  height: 1.65rem;
+  border: 1px solid var(--color-gold-dark);
+  border-radius: 50%;
+  background: radial-gradient(circle at 50% 38%, #2a241a, #0b0c0c 70%);
+  color: var(--color-gold-bright);
+}
+.soundIcon svg { width: 0.95rem; height: 0.95rem; }
+.soundLabel { min-width: 0; overflow-wrap: normal; }
+
+/* Numbered setup steps: a gold numeral beside each step. */
+.steps.steps {
+  max-width: var(--reading-width);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  counter-reset: step;
+}
+.steps.steps > li {
+  position: relative;
+  counter-increment: step;
+  padding-left: 2.75rem;
+}
+.steps.steps > li + li { margin-top: 1.75rem; }
+.steps > li::before {
+  content: counter(step);
+  position: absolute;
+  top: 0.05rem;
+  left: 0;
+  display: grid;
+  place-items: center;
+  width: 1.9rem;
+  height: 1.9rem;
+  border: 1px solid #a8834c;
+  border-radius: 50%;
+  background: linear-gradient(180deg, #7a2620, #3d100e);
+  color: #f8ebc8;
+  font-family: var(--font-display);
+  font-size: 1rem;
+  line-height: 1;
+}
+.steps.steps h4 {
+  margin: 0 0 0.45rem;
+  color: var(--color-gold-bright);
+  font-size: 1.125rem;
+}
+.steps.steps p { margin-bottom: 0.75rem; }
+
+.screenshot.screenshot.screenshot { margin: 0.75rem 0 0; }
+
+.placements { margin: 0.25rem 0 0.75rem; display: grid; gap: 0.45rem; }
+.placements > div {
+  display: grid;
+  grid-template-columns: minmax(0, 13.5rem) minmax(0, 1fr);
+  gap: 0.25rem 1rem;
+  padding: 0.5rem 0.75rem;
+  background: rgb(6 8 10 / 45%);
+  border-left: 2px solid var(--color-gold-dark);
+}
+.placements dt, .placements dd { margin: 0; }
+.placements.placements dd { color: #c6c3bb; font-size: 0.95rem; }
+.note.note { color: var(--color-muted); font-size: 0.95rem; }
+
+.troubleshoot {
+  max-width: var(--reading-width);
+  margin-top: 2rem;
+  padding: 0.85rem 1rem 0.1rem;
+  background: linear-gradient(180deg, rgb(74 19 17 / 30%), rgb(22 22 19 / 60%));
+  border: 1px solid #5a4630;
+  border-left: 3px solid #a8834c;
+}
+.troubleshoot.troubleshoot h4 { margin: 0 0 0.35rem; color: var(--color-gold-bright); }
+.troubleshoot.troubleshoot p { font-size: 0.95rem; }
+
+/* The wheel lives on its own site: one card that links out. */
+.wheelCard {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 1rem;
+  padding: clamp(0.85rem, 2cqi, 1.25rem);
+  border: 10px solid transparent;
+  border-image: url("/assets/dialog-bg-mirrored.webp") 60 fill / 10px / 0 stretch;
+  color: inherit;
+  text-decoration: none;
+  transition: filter 180ms ease, transform 180ms ease;
+}
+.wheelCard:hover, .wheelCard:focus-visible {
+  color: inherit;
+  filter: brightness(1.12);
+  transform: translateY(-2px);
+}
+.wheelImage {
+  display: block;
+  overflow: hidden;
+  border: 1px solid var(--color-gold-dark);
+  background: #000;
+}
+.wheelImage img { display: block; width: 100%; height: auto; }
+.wheelText { display: grid; gap: 0.6rem; justify-items: start; }
+.wheelTitle {
+  color: var(--color-gold-bright);
+  font-family: var(--font-display);
+  font-size: clamp(1.15rem, 2.2cqi, 1.4rem);
+  letter-spacing: 0.03em;
+  line-height: 1.3;
+}
+.wheelBody { color: #c6c3bb; line-height: 1.7; }
+.wheelButton {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  margin-top: 0.25rem;
+  padding: 0.5rem 1.1rem 0.45rem;
+  background: linear-gradient(180deg, #8f2e26, #4a1311);
+  border: 1px solid #a8834c;
+  color: #f8ebc8;
+  font-family: var(--font-display);
+  letter-spacing: 0.05em;
+  text-shadow: 0 1px 2px #000;
+}
+.wheelButton svg { width: 1rem; height: 1rem; }
+
+@container (max-width: 40rem) {
+  .soundList.soundList { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .placements > div { grid-template-columns: minmax(0, 1fr); }
+  .steps.steps > li { padding-left: 2.4rem; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .downloadButton, .wheelCard { transition: none; }
+}

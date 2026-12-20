@@ -25,7 +25,7 @@ export const metadata: Metadata = {
     template: "%s | Werewolf Guides",
   },
   description:
-    "Werewolf builds, ascendancy guides, tier lists, and research for Path of Exile 2.",
+    "Werewolf builds, ascendancy guides, tier lists, and tools for Path of Exile 2.",
 };
 
 export default function RootLayout({
